@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria La Trama - Gastronomía</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+    <body>
+        <header class="header-top">
+            <div class="header-info">
+            </div>
+        </header>
+
+        <header class="header-flex">
+            <div class="logo-container">
+                <img src="" alt="Logo Galerías" class="logo">
+                <div class="gallery-title">
+                    <h1>Galeria La Trama</h1>
+                </div>
+            </div>
+            <nav>
+                <ul class="nav-menu-horizontal">
+                    <li><a href="">Inicio</a></li>
+                    <li><a href="">Servicios</a></li>
+                    <li><a href="">Entretenimientos</a></li>
+                    <li><a href="">Locales Comerciales</a></li>
+                    <li><a href="">Ofertas</a></li>
+                    <li><a href="./gastronomia.html">Gastronomía</a></li>
+                    <li><a href="./contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+
+
+<section class="ubicacion-section">
+
+    <section class="ubicacion-header">
+        <h2 class="ubicacion-title">UBICACIÓN Y LOCALES</h2>
+        <input type="text" id="buscadorLocales" placeholder="Buscar comercio...">
+    </section>
+
+    <div class="ubicacion-container">
+
+        <div class="lista-locales">
+            <ul id="listaLocales">
+            </ul>
+        </div>
+
+        <h2 class="ubicacion-title">MAPA</h2>
+        <div id="map"></div>
+
+    </div>
+
+</section>
+
+
+
+     <footer class="footer-gallery">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="" alt="Logo Galerías" class="footer-logo-img">
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>UBICACIÓN</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Córdoba 550, C1054 CABA</p>
+                    <p><i class="fas fa-phone"></i> 011 5555-5110</p>
+                    <p><i class="fas fa-envelope"></i> info@galerialatrama.com.ar</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>HORARIOS</h3>
+                    <p><i class="fas fa-clock"></i> Locales Comerciales</p>
+                    <p>Lunes a Domingo: 10 A 21 H</p>
+                    <p style="margin-top: 15px;"><i class="fas fa-utensils"></i> Locales Gastronómicos</p>
+                    <p>Lunes a Domingo: 10 A 22 H</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>SÍGUENOS</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Galeria La Trama - Todos los derechos reservados</p>
+                <p>Designed by <span class="designer">Tu Empresa</span></p>
+            </div>
+        </footer>
+
+        <script src="locales.js"></script>
+    </body>
+</html>           
